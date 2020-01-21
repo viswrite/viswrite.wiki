@@ -12,3 +12,5 @@
 * docs リソース
 * styles リソース
 * fonts リソース
+
+柔軟性を考えるとGraphQLもありかな。
