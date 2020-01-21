@@ -9,6 +9,6 @@
 * 知識工学の知見を応用する。
 
 == API
-/docs
-/styles
-/fonts
+* docs リソース
+* styles リソース
+* fonts リソース
