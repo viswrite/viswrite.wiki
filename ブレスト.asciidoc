@@ -12,6 +12,6 @@
 * docs リソース
 * styles リソース
 * fonts リソース
-* filter リソース
+* filters リソース
 
 柔軟性を考えるとGraphQLもありかな。データは保存しない。すべてはクエリ。
